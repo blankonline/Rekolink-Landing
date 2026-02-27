@@ -13,57 +13,76 @@ import { SectionDivider } from '../components/SectionDivider';
 
 export function HomePage() {
   return (
-    <div className="min-h-screen bg-white overflow-x-hidden relative">
-      {/* Scroll progress indicator */}
+    <div className="min-h-screen overflow-x-hidden relative" style={{ background: '#0A0A0A' }}>
       <ScrollProgress />
-      
-      {/* Main content */}
+
       <div className="relative z-10">
+        {/* Dark: Hero */}
         <Hero />
-        
-        {/* Inspirational micro-copy between sections */}
-        <ScrollRevealText 
-          text="In a world of noise, authentic recognition is the new currency." 
+
+        {/* Dark interstitial (after dark hero, before light ValueBeSeen) */}
+        <ScrollRevealText
+          text="In a world of noise, authentic recognition is the new currency."
           highlight="is the new currency"
           position="center"
+          theme="dark"
         />
-        
-        <SectionDivider variant="wave" />
+
+        <SectionDivider theme="light" />
+
+        {/* Light: ValueBeSeen */}
         <ValueBeSeen />
-        
-        <ScrollRevealText 
-          text="Every skill tells a story. Make yours heard." 
+
+        {/* Light interstitial (after light ValueBeSeen, before dark ValueGrowth) */}
+        <ScrollRevealText
+          text="Every skill tells a story. Make yours heard."
           highlight="Make yours heard"
           position="right"
+          theme="light"
         />
-        
-        <SectionDivider variant="dots" />
+
+        <SectionDivider theme="dark" />
+
+        {/* Dark: ValueGrowth */}
         <ValueGrowth />
-        
-        <SectionDivider variant="gradient" />
+
+        <SectionDivider theme="light" />
+
+        {/* Light: AnimatedGraph */}
         <AnimatedGraph />
-        
-        <ScrollRevealText 
-          text="Your potential isn't just a promise. It's proof." 
+
+        {/* Light interstitial (before dark ValuePotential) */}
+        <ScrollRevealText
+          text="Your potential isn't just a promise. It's proof."
           highlight="It's proof"
           position="left"
+          theme="light"
         />
-        
-        <SectionDivider variant="wave" />
+
+        <SectionDivider theme="dark" />
+
+        {/* Dark: ValuePotential */}
         <ValuePotential />
-        
-        <ScrollRevealText 
-          text="Beyond the résumé. Beyond the algorithm. This is you." 
+
+        {/* Dark interstitial (before dark ValueHuman) */}
+        <ScrollRevealText
+          text="Beyond the resume. Beyond the algorithm. This is you."
           highlight="This is you"
           position="center"
+          theme="dark"
         />
-        
-        <SectionDivider variant="dots" />
+
+        <SectionDivider theme="dark" />
+
+        {/* Dark: ValueHuman */}
         <ValueHuman />
-        
-        <SectionDivider variant="gradient" />
+
+        <SectionDivider theme="light" />
+
+        {/* Light: SocialProof */}
         <SocialProof />
-        
+
+        {/* Dark: FinalCTA + Footer (seamless) */}
         <FinalCTA />
         <Footer />
       </div>

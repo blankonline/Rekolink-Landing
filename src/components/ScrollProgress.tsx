@@ -24,7 +24,7 @@ export function ScrollProgress() {
     <>
       {/* Top progress bar */}
       <motion.div
-        className="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#8CA58F] via-[#DC8285] to-[#8CA58F] origin-left z-50"
+        className="fixed top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#47634A] via-[#8CA58F] to-[#47634A] origin-left z-50"
         style={{ scaleX }}
         initial={{ opacity: 0 }}
         animate={{ opacity: isVisible ? 1 : 0 }}
